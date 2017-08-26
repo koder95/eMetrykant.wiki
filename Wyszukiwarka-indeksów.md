@@ -16,7 +16,7 @@ Gdy wprowadzimy dowolny ciąg znaków, program zacznie szukać indeksów, które
 - `nazwisko imię1_imię2 rok`
 - `rok nazwisko imię`
 - `rok nazwisko imię1_imię2`
-Przy pomocy znaku `_` można łączyć wyrazy, takie jak imiona czy nazwiska. Na przykład, aby wyszukać Jana Pawła Kowalskiego należy wpisać: `KOWALSKI JAN_PAWEŁ`.
+Przy pomocy znaku `_` można łączyć wyrazy, takie jak imiona czy nazwiska. Na przykład, aby wyszukać Jana Pawła Kowalskiego należy wpisać: `KOWALSKI&nbsp;JAN_PAWEŁ`.
 
 # Wyszukiwarka po numerze aktu
 ![ansearcher](https://user-images.githubusercontent.com/9617256/29740779-ae5ddfa6-8a5e-11e7-9641-3076a82dd610.png)
